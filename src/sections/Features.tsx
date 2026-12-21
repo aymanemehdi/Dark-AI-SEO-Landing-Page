@@ -22,7 +22,7 @@ export type TabProps = {
 
 const tabs: TabProps[] = [
   {
-    icon: "assets/lottie/vroom.lottie",
+    icon: "/lottie/vroom.lottie",
     title: "User-friendly dashboard",
     isNew: false,
     backgroundPositionX: 0,
@@ -30,7 +30,7 @@ const tabs: TabProps[] = [
     backgroundSizeX: 150,
   },
   {
-    icon: "assets/lottie/click.lottie",
+    icon: "/lottie/click.lottie",
     title: "One-click optimization",
     isNew: false,
     backgroundPositionX: 98,
@@ -38,7 +38,7 @@ const tabs: TabProps[] = [
     backgroundSizeX: 135,
   },
   {
-    icon: "assets/lottie/stars.lottie",
+    icon: "/lottie/stars.lottie",
     title: "Smart keyword generator",
     isNew: true,
     backgroundPositionX: 100,
@@ -108,7 +108,7 @@ const FeatureTab = (
       </div>
       <div className="font-medium">{props.title}</div>
       {props.isNew && (
-        <div className="text-xs text-black font-semibold rounded-full px-2 py-0.5 bg-[#8c44ff]">
+        <div className="ml-auto shrink-0 text-xs text-white font-semibold rounded-full px-2 py-1 border border-[#A369FF] bg-[#8c44ff]/30">
           New
         </div>
       )}
